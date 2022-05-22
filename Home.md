@@ -1,4 +1,6 @@
-**WebStorge front-end Wiki**
+# WebStorge front-end Wiki
+구현된 프론트 엔드 소개을 위한 위키
+
 ## 문서 목차
 [목록](https://github.com/webStorge/front-end/wiki/목록)
 
