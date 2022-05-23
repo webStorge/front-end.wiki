@@ -13,4 +13,4 @@
 ## 사용된 자료 출저
 로그인 및 회원가입 : https://blog.naver.com/PostView.nhnblogId=haha7037&logNo=221854071876&parentCategoryNo=&categoryNo=32&viewDate=&isShowPopularPosts=true&from=search
 
-아이콘 및 소스코드 : https://iqonic.design/product/admin-templates/cloudbox-lite-cloud-storage-website-template-free/?login=success
+아이콘 및 소스코드 : https://icons.getbootstrap.kr/
